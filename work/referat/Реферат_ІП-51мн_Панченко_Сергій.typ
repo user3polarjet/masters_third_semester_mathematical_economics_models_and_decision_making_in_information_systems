@@ -512,15 +512,3 @@ A $!=$ C: суперечність. Отже, спроможне по Кондо
 + Rezaei J. Best-worst multi-criteria decision-making method. Omega, 2015, 53, 49--57.
 + Hwang C.-L., Yoon K. Multiple Attribute Decision Making: Methods and Applications. Berlin: Springer, 1981.
 ]
-
-= Лістинги коду
-
-#let embed_code(file_path, lang_name) = {
-  heading(file_path, level: 2)
-  raw(read(file_path), lang: lang_name, block: true)
-}
-
-#embed_code("leontief.py", "python")
-#embed_code("voting.py", "python")
-#embed_code("young.py", "python")
-#embed_code("theory.py", "python")
