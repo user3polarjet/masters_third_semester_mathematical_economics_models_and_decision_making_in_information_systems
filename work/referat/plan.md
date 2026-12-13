@@ -10,6 +10,7 @@
 | `leontief.py` | обчислення задачі 1 → `build/data.json` + `build/fig*.svg` |
 | `leontief/Leontief/*.lean` | формальні доведення (Lean 4 + Mathlib) |
 | `build/` | усе згенероване (у `.gitignore`) |
+| `refs.yml` | список літератури (бібліографія Typst, цитування `@ключ`) |
 | `task.md` | що вимагає викладач |
 
 ## Збірка

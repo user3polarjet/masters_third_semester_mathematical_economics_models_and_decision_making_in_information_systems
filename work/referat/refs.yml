@@ -1,0 +1,121 @@
+conspect:
+  type: misc
+  title: Конспект лекцій з дисципліни «Моделі математичної економіки та прийняття рішень в інформаційних системах»
+
+thurstone:
+  type: article
+  title: A law of comparative judgment
+  author: Thurstone, L. L.
+  date: 1927
+  parent:
+    type: periodical
+    title: Psychological Review
+    volume: 34
+    issue: 4
+  page-range: 273-286
+
+saaty:
+  type: book
+  title: The Analytic Hierarchy Process
+  author: Saaty, T. L.
+  date: 1980
+  publisher:
+    name: McGraw-Hill
+    location: New York
+
+pavlov:
+  type: article
+  title: Combinatorial optimization under uncertainty and formal models of expert estimation
+  author: Pavlov, A. A.
+  date: 2019
+  parent:
+    type: periodical
+    title: Bulletin of the National Technical University KhPI, Series System Analysis, Control and Information Technologies
+    issue: 1
+  page-range: 3-7
+  serial-number:
+    doi: 10.20998/2079-0023.2019.01.01
+
+moulin:
+  type: book
+  title: Axioms of Cooperative Decision Making
+  author: Moulin, H.
+  date: 1988
+  publisher:
+    name: Cambridge University Press
+    location: Cambridge
+
+nurmi:
+  type: book
+  title: Comparing Voting Systems
+  author: Nurmi, H.
+  date: 1987
+  publisher:
+    name: Springer
+    location: Dordrecht
+
+triantaphyllou:
+  type: book
+  title: "Multi-Criteria Decision Making Methods: A Comparative Study"
+  author: Triantaphyllou, E.
+  date: 2000
+  publisher:
+    name: Kluwer
+    location: Dordrecht
+
+figueira:
+  type: book
+  title: "Multiple Criteria Decision Analysis: State of the Art Surveys"
+  editor:
+    - Figueira, J.
+    - Greco, S.
+    - Ehrgott, M.
+  date: 2005
+  publisher:
+    name: Springer
+    location: New York
+
+bradley:
+  type: article
+  title: "Rank analysis of incomplete block designs: I. The method of paired comparisons"
+  author:
+    - Bradley, R. A.
+    - Terry, M. E.
+  date: 1952
+  parent:
+    type: periodical
+    title: Biometrika
+    volume: 39
+    issue: 3-4
+  page-range: 324-345
+
+luce:
+  type: book
+  title: "Individual Choice Behavior: A Theoretical Analysis"
+  author: Luce, R. D.
+  date: 1959
+  publisher:
+    name: Wiley
+    location: New York
+
+rezaei:
+  type: article
+  title: Best-worst multi-criteria decision-making method
+  author: Rezaei, J.
+  date: 2015
+  parent:
+    type: periodical
+    title: Omega
+    volume: 53
+  page-range: 49-57
+
+hwang:
+  type: book
+  title: "Multiple Attribute Decision Making: Methods and Applications"
+  author:
+    - Hwang, C.-L.
+    - Yoon, K.
+  date: 1981
+  publisher:
+    name: Springer
+    location: Berlin
